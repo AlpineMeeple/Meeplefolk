@@ -1,0 +1,496 @@
+---
+---
+$on-palm: 960px;
+@import "minima";
+
+/* FONTS */
+
+@font-face {
+  font-family: "Futura";
+  src: url("fonts/FuturaCyrillicLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("fonts/FuturaCyrillicBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Luckiest Guy";
+  src: url("fonts/LuckiestGuy-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Page colours and font */
+body {
+  background-color: #160422;
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+}
+/* Use Futura Bold for bold Markdown text */
+strong {
+  font-weight: 700;
+}
+
+/* Header */
+.site-header {
+  background-color: #581186;
+  border-top: 0px solid #000000;
+  border-bottom: 3px solid #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Site name */
+.site-title,
+.site-title:visited {
+  color: #8EC033;
+  font-weight: bold;
+}
+
+/* Headings */
+h1 {
+  color: #8EC033;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-weight: 400;
+  -webkit-text-stroke: 4px #000000;
+  paint-order: stroke fill; 
+}
+
+h2,
+h3 {
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+/* Links */
+a,
+a:visited {
+  color: #ffffff;
+}
+
+a:hover {
+  color: #8EC033;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #000000;
+  border-top: 1px solid #ded3e8;
+}
+
+/* Main action button */
+.button,
+.button:visited {
+  display: inline-block;
+  background-color: #CD2870;
+  color: #000000;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 24px;
+  margin-right: 12px;
+}
+
+
+.button:focus-visible {
+  outline: 3px solid #581186;
+  outline-offset: 4px;
+}
+
+/* Button Colour options */
+.button.button-green,
+.button.button-green:visited {
+  background-color: #8EC033;
+  color: #000000;
+}
+
+.button.button-blue,
+.button.button-blue:visited {
+  background-color: #89DFE8;
+  color: #000000;
+}
+
+.button.button-black,
+.button.button-black:visited {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.button.button-black:hover {
+  color: #8EC033;
+}
+
+/* Size the logo inside the black button */
+.button-black img {
+  height: 80px;
+  width: auto;
+  padding: 0px;
+}
+
+.button:hover,
+.button.button-green:hover,
+.button.button-blue:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Homepage logo */
+img[alt="Meeplefolk"] {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 32px;
+}
+
+.site-nav .page-link {
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 960px) {
+  .site-nav {
+  background-color: #581186;
+  border: none;
+  }
+}
+
+.site-nav .menu-icon > svg {
+  fill: #ffffff;
+}
+
+.header-logo {
+  width: auto;
+  height: 60px;
+}
+
+@media screen and (min-width: 961px) {
+  .site-header .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+  }
+
+  .site-header .wrapper::after {
+    display: none;
+  }
+}
+
+/* Give the page more room on desktop */
+@media screen and (min-width: 1024px) {
+  .wrapper {
+    max-width: 1100px;
+  }
+}
+
+/* Stack text and image by default */
+.text-and-image {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.text-and-image img {
+  max-width: 100%;
+  height: auto;
+  padding: 10px;
+}
+
+/* Put text and image side by side on desktop */
+@media screen and (min-width: 1024px) {
+  .text-and-image {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+/* Two Column Layout */
+.text-and-text {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* Put text and text side by side on desktop */
+@media screen and (min-width: 1024px) {
+  .text-and-text {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    align-items: start;
+  }
+}
+
+.centred-section {
+  text-align: center;
+}
+
+.text-and-text .booking-column {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-column .aftergame-slot {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+
+.booking-column .aftergame-slot .button {
+  margin: 0;
+}
+
+/* Level-two headings on Social Board Games (GREEN) */
+.sbg-content h2 {
+  color: #8EC033;
+}
+
+/* Level-two headings on Blood on the Clocktower (Pink) */
+.botc-content h2 {
+  color: #CD2870;
+}
+
+
+
+
+
+
+
+
+
+
+
+.events-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+.events-nav a {
+  color: #ffffff;
+}
+
+.events-nav a:hover {
+  color: #8EC033;
+}
+
+.events-menu summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 10px;
+}
+
+.events-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.events-menu-links {
+  background-color: #581186;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.events-menu-links a {
+  display: block;
+  padding: 6px 10px;
+}
+
+@media screen and (min-width: 961px) {
+  .events-nav {
+    position: relative;
+  }
+
+  .events-menu-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: max-content;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .events-nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 5px 10px;
+  }
+
+  .events-menu[open] {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+    grid-row: 1 / span 2;
+  }
+
+  .events-menu[open] summary {
+    grid-column: 2;
+  }
+
+  .events-menu-links {
+    grid-column: 1 / -1;
+  }
+
+  .events-page-link {
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 1;
+  }
+}
+
+
+.site-nav .nav-link-image {
+  width: auto;
+  height: 30px;
+  vertical-align: middle;
+}
+
+.site-nav .nav-link-image[alt="Discord"] {
+  height: 15px;
+  width: auto;
+}
+
+
+
+
+.meeple-footer-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.meeple-footer-grid ul {
+  list-style: none;
+  margin: 0;
+}
+
+.meeple-footer-grid li + li {
+  margin-top: 2px;
+}
+
+@media screen and (min-width: 768px) {
+  .meeple-footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Keep the desktop menu on one row */
+@media screen and (min-width: 961px) {
+  .site-nav .trigger {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+  }
+
+  .site-nav .trigger > .page-link,
+  .site-nav .trigger > .events-nav {
+    margin: 0;
+    white-space: nowrap;
+  }
+}
+
+
+
+
+/* Session cards*/
+.session-cards {
+  display: grid;
+  gap: 16px;
+  margin-block: 24px;
+}
+
+.session-card {
+  background-color: #281436;
+  border-left: 4px solid #8EC033;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.session-card h2 {
+  font-size: 1.2rem;
+  margin: 0 0 4px;
+}
+
+.session-card p {
+  margin: 0 0 8px;
+}
+
+.session-card p:last-child {
+  margin-bottom: 0;
+}
+
+.session-card--sunday {
+  border-left-color: #89DFE8;
+}
+
+.sbg-content .session-card--sunday h2 {
+  color: #89DFE8;
+}
+
+.meeple-paragraph {
+  display: flow-root;
+}
+
+.meeple-paragraph .text-meeple {
+  float: left;
+  height: 2lh;
+  width: auto;
+  margin-right: 10px;
+}
+
+.meeple-paragraph {
+  display: flow-root;
+}
+
+.meeple-paragraph .text-meeple {
+  height: calc(2lh - 12px);
+  width: auto;
+  margin-block: 6px
+}
+
+.meeple-paragraph .left-meeple {
+  float: left;
+  margin-right: 10px;
+  transform: rotate(-8deg);
+}
+
+.meeple-paragraph .right-meeple {
+  float: right;
+  margin-left: 10px;
+  transform: rotate(8deg);
+}
+
+.text-right {
+  text-align: right;
+}
+
+.meeple-paragraph {
+  text-wrap: balance;
+}
+
+.meeple-paragraph.text-left {
+  text-align: left;
+}
+
+.meeple-paragraph.text-right {
+  text-align: right;
+}

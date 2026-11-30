@@ -2,16 +2,22 @@
 layout: page
 title: Home
 ---
+<section class="centred-section" markdown="1">
+# Welcome to Meeplefolk!
+</section>
+
 <section class="text-and-image">
 <div markdown="1">
 
-# Welcome to Meeplefolk!
 
-We are a board game community in Basingstoke that host regular Board Game Sessions and  Blood on the Clocktower.
+Hello! We’re Meeplefolk — a friendly, inclusive board gaming community based in Basingstoke, Hampshire. Whether you’re new to board games, or have an already enviable shelfie, we’d love to have you!
 
-## Come join us!
 
-Everyone is welcome, whether you’re new to board games or already have shelves full of them. Pop along and see what we are about!
+## Bringing meeples together
+
+If you’re looking to connect with other board game enthusiasts, come along to one of our regular events, such as Social Board Games, Blood on the Clocktower or tabletop roleplaying games. Check out Aftergame to find out what we’re running next. 
+
+Or, if you’re just wanting to chat with like-minded people, feel free to join our Discord server, and get stuck into conversations about your favourite games and hobbies!
 
 </div>
 <img
@@ -19,6 +25,11 @@ Everyone is welcome, whether you’re new to board games or already have shelves
   alt="Meeplefolk members playing a board game"
 >
 </section>
+
+## Find your meeplefolk
+
+We host regular events at small, local venues across Basingstoke town centre. All of our events can be found and booked through the Aftergame app. 
+
 
 <section class="centred-section" markdown="1">
 

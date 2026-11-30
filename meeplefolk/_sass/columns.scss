@@ -1,0 +1,62 @@
+
+
+
+
+
+/* Stack text and image by default */
+.text-and-image {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.text-and-image img {
+  max-width: 100%;
+  height: auto;
+  padding: 10px;
+}
+
+/* Put text and image side by side on desktop */
+@media screen and (min-width: 1024px) {
+  .text-and-image {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+/* Two Column Layout */
+.text-and-text {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* Put text and text side by side on desktop */
+@media screen and (min-width: 1024px) {
+  .text-and-text {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    align-items: start;
+  }
+}
+
+.centred-section {
+  text-align: center;
+}
+
+.text-and-text .booking-column {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-column .aftergame-slot {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+
+.booking-column .aftergame-slot .button {
+  margin: 0;
+}

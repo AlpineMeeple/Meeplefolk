@@ -1,0 +1,52 @@
+
+
+
+/* Button */
+.button,
+.button:visited {
+  display: inline-block;
+  background-color: #CD2870;
+  color: #000000;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 24px;
+  margin-right: 12px;
+}
+
+/* Colour when using tab key to navigate to button */
+.button:focus-visible {
+  outline: 3px solid #c8c4ca;
+  outline-offset: 4px;
+}
+
+/* Button Colour options */
+.button.button-green,
+.button.button-green:visited {
+  background-color: #8EC033;
+  color: #000000;
+}
+
+.button.button-blue,
+.button.button-blue:visited {
+  background-color: #89DFE8;
+  color: #000000;
+}
+
+.button.button-black,
+.button.button-black:visited {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.button.button-black:hover {
+  color: #8EC033;
+}
+
+.button:hover,
+.button.button-green:hover,
+.button.button-blue:hover {
+  color: #ffffff;
+  text-decoration: none;
+}

@@ -1,0 +1,81 @@
+
+
+/* FONTS */
+
+@font-face {
+  font-family: "Futura";
+  src: url("fonts/FuturaCyrillicLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Futura";
+  src: url("fonts/FuturaCyrillicBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Luckiest Guy";
+  src: url("fonts/LuckiestGuy-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* Use Futura Bold for bold Markdown text */
+strong {
+  font-weight: 700;
+}
+
+/* Headings */
+h1 {
+  color: #8EC033;
+  font-family: "Luckiest Guy", Arial, sans-serif;
+  font-weight: 400;
+  -webkit-text-stroke: 4px #000000;
+  paint-order: stroke fill; 
+}
+
+h2,
+h3 {
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+
+
+/* Links */
+a,
+a:visited {
+  color: #ffffff;
+}
+
+a:hover {
+  color: #8EC033;
+}
+
+
+/* ----- EXEPTIONS ----- */
+
+
+/* Level-two headings on Social Board Games (GREEN) */
+.sbg-content h2 {
+  color: #8EC033;
+}
+
+/* Level-two headings on Blood on the Clocktower (Pink) */
+.botc-content h2 {
+  color: #CD2870;
+}

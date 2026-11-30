@@ -1,0 +1,172 @@
+/* ----- PAGE BODY ----- */
+
+/* Give the page more room on desktop */
+@media screen and (min-width: 1024px) {
+  .wrapper {
+    max-width: 1100px;
+  }
+}
+
+/* Page colour*/
+body {
+  background-color: #160422;
+}
+
+
+
+/* ----- HEADER ----- */
+
+.site-header {
+  background-color: #581186;
+  border-top: 0px solid #000000;
+  border-bottom: 3px solid #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Site name (REDUNDENT)*/
+.site-title,
+.site-title:visited {
+  color: #8EC033;
+  font-weight: bold;
+}
+
+.header-logo {
+  width: auto;
+  height: 60px;
+}
+
+.site-nav .page-link {
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+/*Styles hamburger menu and dropdown
+when the browser window is 960px wide or narrower.*/
+@media screen and (max-width: 960px) {
+  .site-nav {
+  background-color: #581186;
+  border: none;
+  }
+}
+
+.site-nav .menu-icon > svg {
+  fill: #ffffff;
+}
+
+@media screen and (min-width: 961px) {
+  .site-header .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+  }
+
+  .site-header .wrapper::after {
+    display: none;
+  }
+}
+
+
+/* ----- Events Dropdown Navigation ----- */
+.events-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffffff;
+  font-family: "Futura", Arial, sans-serif;
+  font-weight: 700;
+}
+
+.events-nav a {
+  color: #ffffff;
+}
+
+.events-nav a:hover {
+  color: #8EC033;
+}
+
+.events-menu summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 10px;
+}
+
+.events-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.events-menu-links {
+  background-color: #581186;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.events-menu-links a {
+  display: block;
+  padding: 6px 10px;
+}
+
+@media screen and (min-width: 961px) {
+  .events-nav {
+    position: relative;
+  }
+
+  .events-menu-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: max-content;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .events-nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 5px 10px;
+  }
+
+  .events-menu[open] {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+    grid-row: 1 / span 2;
+  }
+
+  .events-menu[open] summary {
+    grid-column: 2;
+  }
+
+  .events-menu-links {
+    grid-column: 1 / -1;
+  }
+
+  .events-page-link {
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 1;
+  }
+}
+
+
+.site-nav .nav-link-image {
+  width: auto;
+  height: 30px;
+  vertical-align: middle;
+}
+
+.site-nav .nav-link-image[alt="Discord"] {
+  height: 15px;
+  width: auto;
+}
+
+/* ----- FOOTER ----- */
+
+/* Footer */
+.site-footer {
+  background-color: #000000;
+  border-top: 1px solid #ded3e8;
+}
