@@ -1,0 +1,73 @@
+
+
+
+.home-event-cards {
+  display: grid;
+  gap: 16px;
+  margin-block: 24px;
+}
+
+.home-event-cards .home-event-card {
+  background-color: #8ec033;
+  display: flex;
+  flex-direction: column;
+  padding: 0 3px 3px;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.home-event-cards .home-event-card:hover {
+  text-decoration: none;
+}
+
+.home-event-cards .home-event-card--clocktower {
+  background-color: #cd2870;
+}
+
+.home-event-cards .home-event-card--rpg {
+  background-color: #89dfe8;
+}
+
+.home-event-cards .home-event-card h3 {
+  display: flex;
+  align-items: center;
+  min-height: 2.4em;
+  margin: 0;
+  padding: 12px 15px;
+  color: #000000;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.home-event-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 11px;
+  background-color: #160422;
+  color: #ffffff;
+}
+
+.home-event-card-body p {
+  margin: 0;
+}
+
+.home-event-more {
+  margin-top: auto;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.home-event-cards .home-event-card:hover,
+.home-event-cards .home-event-card:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+@media screen and (min-width: 900px) {
+  .home-event-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -34,3 +34,22 @@
     </div>
   </div>
 </footer>
+
+
+<!-- All external links open in a new tab -->
+
+<script>
+  document.querySelectorAll('a[href]').forEach((link) => {
+    const url = new URL(link.href);
+    const isWebLink = url.protocol === 'https:' || url.protocol === 'http:';
+    const isMeeplefolk =
+      url.origin === window.location.origin ||
+      url.hostname === 'meeplefolk.co.uk' ||
+      url.hostname === 'www.meeplefolk.co.uk';
+
+    if (isWebLink && !isMeeplefolk) {
+      link.target = '_blank';
+      link.relList.add('noopener');
+    }
+  });
+</script>

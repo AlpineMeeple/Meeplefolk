@@ -29,6 +29,7 @@
 body {
   color: #ffffff;
   font-family: "Futura", Arial, sans-serif;
+  font-size: 1.125rem;
   font-weight: 300;
   line-height: 1.7;
 }
@@ -78,4 +79,9 @@ a:hover {
 /* Level-two headings on Blood on the Clocktower (Pink) */
 .botc-content h2 {
   color: #CD2870;
+}
+
+h1.welcome-heading {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
 }
