@@ -37,7 +37,7 @@ You are also welcome to join our [Discord](https://discord.gg/gHSVJGqYn4){: .gre
 ## Learn more about...
 
 <div class="home-event-cards">
-  <a class="home-event-card" href="{{ '/SBG/' | relative_url }}">
+  <a class="home-event-card" href="{{ '/sbg/' | relative_url }}">
     <h3>Social Board Games</h3>
     <div class="home-event-card-body">
       <p>A relaxed, friendly gathering of meeples, with over 100 board games to try.</p>
