@@ -41,7 +41,8 @@ You are also welcome to join our [Discord](https://discord.gg/gHSVJGqYn4){: .gre
     <h3>Social Board Games</h3>
     <div class="home-event-card-body">
       <p>A relaxed, friendly gathering of meeples, with over 100 board games to try.</p>
-      <p><strong>Thursday evenings and the fourth Sunday of each month</strong></p>
+      <p><em>Thursday evenings and the fourth Sunday of each month</em></p>
+      <span class="home-event-more" aria-hidden="true">Learn more</span>
     </div>
   </a>
 
@@ -50,6 +51,7 @@ You are also welcome to join our [Discord](https://discord.gg/gHSVJGqYn4){: .gre
     <div class="home-event-card-body">
       <p>Social deception at its finest. Can you find and kill the demon before it’s too late?</p>
       <p><strong>Tuesday evenings and the fourth Sunday of each month</strong></p>
+      <span class="home-event-more" aria-hidden="true">Learn more</span>
     </div>
   </a>
 
@@ -58,6 +60,7 @@ You are also welcome to join our [Discord](https://discord.gg/gHSVJGqYn4){: .gre
     <div class="home-event-card-body">
       <p>Explore the world of Dellisia in unforgettable adventures hosted by our experienced GMs.</p>
       <p><strong>Thursday evenings from 7 January</strong></p>
+      <span class="home-event-more" aria-hidden="true">Learn more</span>
     </div>
   </a>
 </div>
