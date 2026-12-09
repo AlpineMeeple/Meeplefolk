@@ -16,14 +16,11 @@ Hello! We’re Meeplefolk — a friendly, inclusive board gaming community based
 
 ## Bringing meeples together
 
-We are a not-for-profit group lead by several friendly volunteers. Between the founders and volunteers, we have a wealth of experience with tabletop games and we love to bring new people into the world we love! 
+Founded by board game and tabletop roleplaying enthusiasts, Meeplefolk is a not-for-profit community led by friendly volunteers. We’ve got lots of experience with tabletop games, and love to share our hobbies with new players, so come along and see what we’re all about!
  
-Tabletop games are a fantastic way to socialise, and meet new people from all walks of life. It doesnt matter if you are new, or experanced, come along to find your fellow Meeplefolk!
-
-
-All of our events can be found on the [Aftergame](https://aftergame.app/groups/meeplefolk){: .green-link} App. 
- 
-You are also welcome to join our [Discord](https://discord.gg/gHSVJGqYn4){: .green-link} community for other events, chit chat and more!
+We run regular events at local venues across Basingstoke town centre, including Blood of the Clocktower, Social Board Games and Dungeons & Dragons in our own custom world!
+All our events can be found on the [Aftergame](https://aftergame.app/groups/meeplefolk){: .green-link} App.
+You can also join our [Discord](https://discord.gg/gHSVJGqYn4){: .green-link} community for other events, chit chat and more!
 
 </div>
 <img
