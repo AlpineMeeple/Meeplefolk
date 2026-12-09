@@ -70,6 +70,17 @@ when the browser window is 960px wide or narrower.*/
 }
 
 
+.site-unboxing-banner {
+  margin: 0;
+  padding: 8px 16px;
+  background-color: #b91c1c;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
 /* ----- Events Dropdown Navigation ----- */
 .events-nav {
   display: inline-flex;
